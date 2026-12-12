@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Headroom — Support</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav>
+  <a href="./">Support</a>
+  <a href="privacy.html">Privacy policy</a>
+</nav>
+
+<h1>Headroom support</h1>
+<p class="lede">A private budgeting app for iPhone. It tells you one number: what you can spend today.</p>
+
+<h2>What the app does</h2>
+<p>Headroom works out a budget for your own month — you pick the day your month starts, usually payday. It takes your income, subtracts your fixed costs (rent, loans, insurance) and your savings target, and reserves your subscriptions up front. What is left is your day-to-day budget, spread across the days of the period.</p>
+<ul>
+  <li><strong>Can spend today</strong> — the money left, divided by the days left. It updates the moment you log anything.</li>
+  <li><strong>Fixed vs budget</strong> — every expense is one or the other, so a rent payment never eats your daily spending money.</li>
+  <li><strong>Recurring items</strong> — income, fixed costs and subscriptions log themselves on their due date at the planned amount, and you can correct the real amount.</li>
+  <li><strong>Home screen widget</strong> — the budget bar, the daily number, and a "+" button that jumps straight to adding an expense.</li>
+  <li><strong>Reports</strong> — month split, category breakdown, and one category tracked over the last 12 periods.</li>
+</ul>
+<p>There is no bank connection and no money ever moves. Everything is typed in by you or logged by your own Shortcuts automation.</p>
+
+<h2>Setting up Apple Pay logging</h2>
+<p>This is optional. It uses Apple's own Shortcuts app, and you build it yourself in a couple of minutes. The app has the same guide inside it, under <strong>Settings → Apple Pay auto-logging</strong>.</p>
+<ol>
+  <li>Open the <strong>Shortcuts</strong> app and go to the <strong>Automation</strong> tab.</li>
+  <li>Tap <strong>+</strong> (or <strong>New Automation</strong>) and choose the <strong>Transaction</strong> trigger. On iOS 26 the same trigger is called <strong>Wallet</strong>.</li>
+  <li>Pick the card or cards you tap with, then tap <strong>Next</strong>.</li>
+  <li>Choose <strong>Run Immediately</strong> and turn <strong>Notify When Run</strong> off if you do not want a banner each time.</li>
+  <li>Add the action <strong>Log Payment</strong> from Headroom.</li>
+  <li>Set its Amount, Merchant and Card fields to the matching variables from the Transaction trigger (tap each field and pick the shortcut input variable).</li>
+  <li>Save. The next time you tap to pay in a shop, the expense appears in Headroom marked <strong>to review</strong>.</li>
+</ol>
+<h3>Good to know</h3>
+<ul>
+  <li>The trigger only fires for in-store tap payments. Online payments, in-app Apple Pay, direct debits and bank transfers are not captured — add those manually or as recurring items.</li>
+  <li>Apple sometimes passes a blank merchant or a zero amount. The payment is still saved and flagged <strong>to review</strong>, so nothing is lost. Open it and fix the amount.</li>
+  <li>The first time an unknown card appears it uses your default account and asks you to map it when you review. After that it remembers.</li>
+  <li>When you correct a category for a shop, that shop uses the corrected category from then on.</li>
+</ul>
+
+<h2>Export and restore</h2>
+<p>Your data lives on your iPhone, so it is worth keeping your own copy.</p>
+<ul>
+  <li><strong>Daily iCloud backup:</strong> with iCloud Drive on, the app saves a backup every day to iCloud Drive › Headroom and keeps the last 30. <code>Headroom-latest.json</code> in the same folder always holds your current data. Settings → Backups &amp; export shows the last backup.</li>
+  <li><strong>Export a full backup:</strong> Settings → Backups &amp; export → <strong>Full backup · JSON</strong>. The share sheet opens; save the file to Files, iCloud Drive, or send it to yourself.</li>
+  <li><strong>Export transactions as CSV:</strong> Settings → Backups &amp; export → <strong>Transactions · CSV</strong>, for opening in a spreadsheet.</li>
+  <li><strong>Restore:</strong> Settings → Backups &amp; export → <strong>Restore backup</strong>, then pick a JSON backup file. Restoring replaces what is in the app, so export first if you are unsure.</li>
+</ul>
+<p>Your iPhone's normal iCloud or computer backup also includes the app's data. Deleting the app deletes its data from the device.</p>
+
+<h2>Contact</h2>
+<p>Questions, bugs or ideas: <a href="mailto:karlzard99@gmail.com">karlzard99@gmail.com</a>. Please say which iPhone and iOS version you are on, and what you were doing when it went wrong.</p>
+
+<footer>
+  <p>Headroom — iPhone only, iOS 17 and later. <a href="privacy.html">Privacy policy</a></p>
+</footer>
+</main>
+</body>
+</html>
